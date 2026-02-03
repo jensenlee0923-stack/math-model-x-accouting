@@ -66,12 +66,18 @@
 
     <div class="container">
         <div class="header-row">
-            <h2>Math. Modelling in Accounting   </h2>         
+            <h2>Math. Modelling in Accounting</h2>          
             
             <div class="toggle-container">
                 <button class="toggle-btn active" onclick="setView('asset')" id="btn-asset">Asset Value (Balance Sheet)</button>
                 <button class="toggle-btn" onclick="setView('profit')" id="btn-profit">Profit Impact (Expense)</button>
             </div>
+        </div>
+        
+        <div style="background: #fff3cd; color: #856404; padding: 10px; border-radius: 6px; font-size: 0.85rem; margin-bottom: 20px; border-left: 4px solid #ffeeba;">
+            <strong>⚠️ Disclaimer for BAFS Students:</strong> 
+            Please refer to definitions provided by your subject teacher. 
+            This tool illustrates how <em>mathematical functions</em> are applied in modeling; terms may differ slightly from the HKDSE BAFS syllabus.
         </div>
         
         <div class="controls">
@@ -323,7 +329,7 @@
             document.getElementById('diff-end').innerText = (diffEnd > 0 ? "+" : "") + '$' + diffEnd.toLocaleString();
 
             const insightBox = document.getElementById('insight-text');
-            insightBox.innerHTML = `<strong>💡 The Lesson:</strong> In Year 1, using Declining Balance makes your profit 
+            insightBox.innerHTML = `<strong>💡 Takeaways:</strong> In Year 1, using Declining Balance makes your profit 
             <strong>$${Math.abs(diff1).toLocaleString()} lower</strong> than Straight Line. 
             <br>Startups often like this because lower profit means <strong>lower taxes</strong> today. 
             In the final year, the situation flips, and your profit is higher!`;
